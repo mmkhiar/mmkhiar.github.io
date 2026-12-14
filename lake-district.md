@@ -1,6 +1,6 @@
-[Home](index.html) | [About](about.html) | [Resume](resume.html) |
-[Wildfire](wildfire.html) | [Lake District](lake-district.html) |
-[Kilauea](kilauea.html) | [COVID](covid.html)
+[Home](index.html) \| [About](about.html) \| [Resume](resume.html) \|
+[Wildfire](wildfire.html) \| [Lake District](lake-district.html) \|
+[Kilauea](kilauea.html) \| [COVID](covid.html)
 
 ---
 
