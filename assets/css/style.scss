@@ -1,0 +1,48 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Version C: Dark. A dark background like your wildfire dashboard, so the maps stand out */
+
+body { background: #14171b; color: #aeb6bf; font-size: 15px; line-height: 1.65; }
+h1, h2, h3, h4, h5, h6, strong, th, dt { color: #eef1f4; }
+a { color: #6cb6ff; }
+a:hover, a:focus { color: #a8d4ff; }
+header h1 a { color: #eef1f4; }
+header p { color: #8b949e; }
+hr { background: #2a3038; }
+footer, footer small { color: #6e7781; }
+td, th { border-bottom-color: #2a3038; }
+
+@media screen and (min-width: 961px) {
+  .wrapper { width: auto; max-width: 1100px; }
+  header, footer { width: 280px; }
+  section { width: calc(100% - 330px); max-width: 740px; }
+}
+@media screen and (max-width: 960px) {
+  section { border-color: #2a3038; }
+}
+
+section > p:first-child { font-size: 0; margin-bottom: 16px; }
+section > p:first-child a {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 2;
+  font-weight: 700;
+  color: #d6dde4;
+  margin-right: 22px;
+}
+section > p:first-child a:hover { color: #6cb6ff; }
+
+section h1 { font-size: 36px; margin-bottom: 16px; }
+section h2 { margin-top: 36px; padding-bottom: 6px; border-bottom: 1px solid #2a3038; }
+section h3 { margin-top: 26px; }
+
+section img { display: block; border: 1px solid #2a3038; border-radius: 6px; }
+section p > em:only-child {
+  display: block;
+  margin-top: -8px;
+  font-size: 13px;
+  color: #7d8590;
+}
